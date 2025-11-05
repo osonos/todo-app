@@ -1,0 +1,235 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  max-width: 500px;
+  margin: 40px auto;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  overflow: hidden;
+}
+
+.container h1 {
+  text-align: center;
+  padding: 24px;
+  background: #5a67d8;
+  color: white;
+  margin: 0;
+  font-size: 24px;
+}
+
+.input-group {
+  display: flex;
+  padding: 20px;
+  gap: 10px;
+}
+
+.input-group input {
+  flex: 1;
+  padding: 14px;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  font-size: 16px;
+  outline: none;
+  transition: all 0.2s;
+}
+
+.input-group input:focus {
+  border-color: #5a67d8;
+}
+
+.input-group button {
+  padding: 0 20px;
+  background: #5a67d8;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.input-group button:hover {
+  background: #4c51bf;
+}
+
+.liste {
+  list-style: none;
+  padding: 0 20px 20px;
+}
+
+.gorev {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f8fafc;
+  margin: 10px 0;
+  padding: 16px;
+  border-radius: 12px;
+  border-left: 4px solid #5a67d8;
+  transition: 0.2s;
+}
+
+.gorev:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.gorev span {
+  font-size: 16px;
+  color: #2d3748;
+}
+
+.sil {
+  background: #e53e3e;
+  color: white;
+  border: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s;
+}
+
+.sil:hover {
+  background: #c53030;
+  transform: scale(1.1);
+}
+.gorev.tamamlandi {
+  opacity: 0.6;
+  text-decoration: line-through;
+  border-left-color: #48bb78;
+}
+
+.gorev.tamamlandi span {
+  color: #718096;
+}
+.filter-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.filter-buttons button {
+  padding: 8px 16px;
+  border: 2px solid #5a67d8;
+  background: white;
+  color: #5a67d8;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.filter-buttons button:hover {
+  background: #eef2ff;
+}
+
+.filter-buttons button.active {
+  background: #5a67d8;
+  color: white;
+}
+/* Dark Mode */
+body.dark {
+  background: #121212;
+}
+
+.container.dark {
+  background: #1e1e1e;
+  color: #e0e0e0;
+}
+
+.container.dark h1 {
+  color: #bb86fc;
+}
+
+.container.dark .input-group input {
+  background: #2d2d2d;
+  border-color: #444;
+  color: #e0e0e0;
+}
+
+.container.dark .input-group input::placeholder {
+  color: #888;
+}
+
+.container.dark .input-group button,
+.container.dark .filter-buttons button {
+  background: #bb86fc;
+  color: #121212;
+  border-color: #bb86fc;
+}
+
+.container.dark .filter-buttons button:hover {
+  background: #cf92ff;
+}
+
+.container.dark .filter-buttons button.active {
+  background: #03dac6;
+  color: #121212;
+}
+
+.container.dark .gorev {
+  background: #2d2d2d;
+  border-left-color: #bb86fc;
+}
+
+.container.dark .gorev.tamamlandi {
+  opacity: 0.6;
+  border-left-color: #03dac6;
+}
+
+.container.dark .sil {
+  background: #cf6679;
+}
+
+.container.dark .sil:hover {
+  background: #f28b82;
+}
+
+/* Tema Butonu */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px;
+  background: #5a67d8;
+  color: white;
+  margin: 0;
+}
+
+.theme-toggle {
+  padding: 8px 16px;
+  background: rgba(255,255,255,0.2);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.theme-toggle:hover {
+  background: rgba(255,255,255,0.3);
+}
+
+.container.dark .header {
+  background: #333;
+}
